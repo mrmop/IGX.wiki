@@ -1,1 +1,43 @@
-Welcome to the IGX wiki!
+<h2>What is IGX?</h2>
+IGX stands for Instant Games Extension, it is basically a replacement object for the Facebook Instant Games FBInstant object which enables developers to:
+<ul>
+<li>Deploy games created that use the <a href="https://developers.facebook.com/docs/games/instant-games">Facebook Instant Games API</a> to the web and beyond with little to no code changes</li>
+<li>Build instant game features into existing games before deploying to the Instant Games platform, saving valuable time and money</li>
+<li>Bolster the existing Instant Games platform with new features via FBInstant.ext, such as real time user to user communication</li>
+</ul>
+
+<h2>Why IGX?</h2>
+IGX was created to enable developers to maximise their development time and money. It's difficult and time consuming to port games to Instant Games taking into consideration platform features, but its also more difficult to port games from Instant Games to web because so many features are lost without considerable back-end work to replace them. IGX attempts to replace some features that the IG platform provides to enable the developer to retain as much functionality as possible.
+
+<h2>What features are available?</h2>
+The following features are available:
+<ul>
+<li>Initialisation including entry point data via the url</li>
+<li>User login / management (anonymous, credentials, Facebook and shortcode logins)</li>
+<li>User data persistence on server</li>
+<li>Facebook sharing</li>
+<li>Leaderboards</li>
+<li>Interstitial and Rewarded adverts</li>
+<li>Analytics</li>
+<li>Payments</li>
+</ul>
+
+<h2>What other features are available?</h2>
+The layer also includes additional functionality that is available outside of the Facebook Instants API, these features include:
+<ul>
+<li>Login status</li>
+<li>User registration</li>
+<li>Account conversion</li>
+<li>Password management</li>
+<li>Profile query and modification</li>
+<li>Add / remove / find friends</li>
+<li>Real time user to user messaging</li>
+<li>Referral system</li>
+<li>Sharing on Twitter</li>
+</ul>
+
+<h2>What features will be coming?</h2>
+<ul>
+<li>Contexts</li>
+<li>Portal specific services</li>
+</ul>
