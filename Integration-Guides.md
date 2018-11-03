@@ -1,4 +1,4 @@
-## Integrating Crazy Games (Game Service, Storage Service, User Service, Leaderboards Service, Messaging Service, Referral Service)
+## Integrating Xtralife (Game Service, Storage Service, User Service, Leaderboards Service, Messaging Service, Referral Service)
 The default back-end used by IGX is <a href="http://xtralife.cloud/">Xtralife</a>, you will need to create a free account and add a game to obtain an API key and secret to use the API.
 Once you have an account and have added a game to the system you will be given an API key and secret which you can use to access back-end features.
 
