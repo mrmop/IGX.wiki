@@ -117,7 +117,7 @@ You can also get the type of login that the user has logged in with:
 ```
 var login_type = FBInstant.ext.getLoginType();
 ```
-## Getting user Registration Date
+## Getting User Registration Date
 You can determine when the user created their account:
 ```
 var account_date = FBInstant.ext.getRegistrationDate();
