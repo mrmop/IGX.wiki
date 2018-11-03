@@ -1,4 +1,13 @@
-IGX supports saving user game data sever side allowing the user to play a game from any device and continue play from where  they left off. User data is also stored to the browser local storage as a back-up just in case.
+IGX supports saving user game data sever side via the StorageService allowing the user to play a game from any device and continue play from where  they left off. User data is also stored to the browser local storage as a back-up just in case.
+
+## Setting up Storage Service
+The storage service is created in the same way as other services, e.g:
+
+```
+new StorageService("xtralife");
+```
+
+Note that if you called FBInstant.createDefaultServices() to create the default services then you should not recreate the storage service module.
 
 ## Saving User Data
 ```
