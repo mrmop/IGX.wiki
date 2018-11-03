@@ -97,6 +97,15 @@ var name = FBInstant.player.getName();
 var photo = FBInstant.player.getPhoto();
 var id = FBInstant.player.getID();
 ```
+## Updating the Users Profile Data
+You can update individual fields of the users profile once the are logged in. Lets take a look at how to update the users display name:
+```
+    FBInstant.ext.setProfileAsync({displayName: "new_name"}).then(function() {
+    });
+```
+This offers an easy way for anonymous users that do not connect via a social account to be able to customise their game.
+
+
 
 
 
