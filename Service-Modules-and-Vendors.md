@@ -1,0 +1,26 @@
+IGX is designed in way that allows different portions of functionality provided by Facebook Instant Games (IG) to be replaced by different back-ends. At this moment in time the following service modules are available:
+<ul>
+<li>GameService - Provides basic initialisation for specific back-ends</li>
+<li>StorageService - Provides access to server side data storage</li>
+<li>UserService - Provides user login, registration, account management, profile access etc..</li>
+<li>LeaderboardsService - Provides access to leaderboards</li>
+<li>MessagingService - Provides access to user to user messages (this is not available in IG, but can be used to augment IG)</li>
+<li>ReferralService - Provides access to referral code generation (this is not available in IG, but can be used to augment IG)</li>
+<li>ShareService - Provides access to social sharing</li>
+<li>AnalyticsService - Provides access to analytics</li>
+<li>AdsService - Provides access to monetisation with adverts</li>
+<li>PaymentsService - Provides access to monetisation with in-app purchases</li>
+</ul>
+
+Each service module may have a variety of different back-ends that provide the actual implementation of the service. A back-end provider is called a vendor. For example, the AdsService can use the CrazyGames or GameDistribution vendors to provide the back-end functionality.
+
+When creating the service module you can inform IGX which vendor you intend to use, e.g.:
+
+```
+new AdsService("crazygames");
+```
+or
+```
+new AdsService("gamedistribution");
+```
+
