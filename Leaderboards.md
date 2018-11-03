@@ -24,6 +24,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
 
 ## Retrieving a Leaderboard Score
 Below is an example that shows how to retrieve a score:
+```
 FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard)
     {
@@ -33,9 +34,11 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     }).catch(function(error) {
         // Error retrieving score
     });
+```
 
 ## Retrieving a Global Leaderboard
 Below is an example that shows how to retrieve a leaderboard:
+```
 FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard) {
         return leaderboard.getEntriesAsync(count, start);
@@ -44,9 +47,11 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     }).catch(function(error) {
         // Error retrieving leaderboard
     });
+```
 
 ## Retrieving a Connected Player Leaderboard
 Below is an example that shows how to retrieve a leaderboard:
+```
 FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard) {
         return leaderboard.getConnectedPlayerEntriesAsync(count, start);
@@ -55,6 +60,6 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     }).catch(function(error) {
         // Error retrieving leaderboard
     });
-
+```
 
 
