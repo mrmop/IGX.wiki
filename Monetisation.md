@@ -30,7 +30,7 @@ if (supportedAPIs.includes("getRewardedVideoAsync"))
     // Rewaraded video ads are supported
 ```
 
-## Requesting and displaying adverts
+## Requesting and displaying interstitial adverts
 An example showing how to request an interstitial advert:
 ```
 var preloadedAd; // Has to be stored so we can play it at a later time
@@ -54,6 +54,33 @@ preloadedAd.showAsync()
     // Error showing ad
 });
 ```
+## Requesting and displaying rewarded video adverts
+An example showing how to request a rewarded video advert:
+```
+var preloadedAd; // Has to be stored so we can play it at a later time
+FBInstant.getRewardedVideoAsync(placement_id,
+    ).then(function(rewarded) {
+        preloadedAd = rewarded;
+        return rewarded.loadAsync();
+    }).then(function() {
+        // Rewarded ad preloaded
+    }).catch(function(err){
+        // Rewarded ad failed to preload
+    }
+);
+```
+An example showing how to play a rewarded video advert:
+```
+preloadedAd.showAsync()
+.then(function() {
+    // Ad shown
+}).catch(function(e) {
+    // Error showing ad
+});
+```
+
+
+
 
 
 
