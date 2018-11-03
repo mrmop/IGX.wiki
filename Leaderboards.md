@@ -67,5 +67,6 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
         // Error retrieving leaderboard
     });
 ```
-
+## Collecting New Leaderboard Data
+Its worth thinking about your user and the server when collecting new leaderboard information. Its not generally wise to collect fresh leaderboard inside of a loop because it will hammer both the user and the server. Try to only collect new leaderboard data every few minutes.
 
