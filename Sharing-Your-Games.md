@@ -1,5 +1,5 @@
 # Sharing data via the URL
-IGX supports sharing of the URL where the game is hosted along with information about the games state which is encoded into the URL. Any game launched from the shared URL will be have access to the data that was shared via the entry point data.
+IGX supports sharing of the URL where the game is hosted along with information about the games state which is encoded into the URL. Any game launched from the shared URL will have access to the data that was shared via the entry point data.
 Below is an example that shows how to get data that was shared via the games URL:
 
 ```
@@ -38,7 +38,7 @@ FBInstant.shareAsync({
 
 By default sharing takes place via the primary sharing mechanism for whichever sharing service you are using, the default uses Facebook sharing.
 
-# Sharing via Facebook
+## Sharing via Facebook
 Facebook will scrape the url that you supply and use the OG tags located at the destination to generate a nice looking preview. This is great for static content, but we would like to show game state data in the title and description of the context shared. In order to add this customisation you will need a server side script which can generate the OG tags when the page is requested, an example of such a page is shown below:
 ```
 <!DOCTYPE html> 
@@ -78,6 +78,21 @@ Facebook will scrape the url that you supply and use the OG tags located at the 
 <body>
 </body>  
 </html>
+```
+## Sharing via Twitter
+IGX extensions provide sharing via Twitter, using the same set of options. To share data via Twitter we can call:
+```
+FBInstant.shareTwitterAsync({
+    intent: "INVITE",
+    image: NULL,
+    text: "i JUST SCORED 100 POINTS",
+    data: { data: my_shared_data },
+})
+.then(function(){
+    // Shared successful
+}).catch(function(error) {
+    // Sharing error
+});
 ```
 
 
