@@ -1,1 +1,19 @@
-Coming soon
+Connected players are users that play the game and are friends with the user. Leaderboards can also be scoped by connected players enabling friends to compete directly against each other for the top spots.
+
+## Adding a Friend
+You can add another user as a friend if you have their gamer ID:
+if (FBInstant.ext !== undefined)
+{
+    FBInstant.ext.addFriendAsync(data).then(function(success) {
+        if (success)
+           // Friend added
+    });
+}
+Passing gamer ID's around can be done a variety of ways, you can:
+<ul>
+<li>Share a link which contains the users game id. When the recipient clicks the link they can add the sender as a friend</li>
+<li>Display the users game ID to them and ask them to copy and send it to their friend. The recipient can then add their friend using the ID that was sent</li>
+</ul>
+
+You can get a list of the users connected players as follows:
+
