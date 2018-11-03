@@ -38,6 +38,57 @@ if (FBInstant.ext !== undefined)
     });
 }
 ```
-Once the user is conncted and logged in via Facebook, their name, email address and Facebook profile picture url will be stored in the users profile.
+Once the user is connected and logged in via Facebook, their name, email address and Facebook profile picture url will be stored in the users profile.
+
+## Login with Shortcode
+The user can log in via a short code which they can retrieve in cases where they forget their account details.
+
+## Resetting User Password
+Users often forget log in details, so the user can request a short code to log in with to restore their session.
+```
+if (FBInstant.ext !== undefined)
+{
+    FBInstant.ext.resetPasswordAsync("forgetful@user.com", "developer@yourdomain.com", "Lost Password", { body: "You can login with this <b>[[SHORTCODE]]</b>", html: true }).then(function(error) {
+        if (error === null)
+            // Success
+    });
+}
+```
+
+## Changing a Users Password
+Users sometimes want to change their password, the example below shows how to change the logged in users password:
+```
+if (FBInstant.ext !== undefined)
+{
+    FBInstant.ext.changePasswordAsync("mynewpassword").then(function(error) {
+        if (error === null)
+            // Success
+    });
+}
+```
+## Converting Anonymous Accounts
+Once the user is logged in anonymously,  it is possible to link their account to an email account or social account such as Facebook. Lets take a look at an example:
+
+```
+LibSocial.Facebook.Login(function(response) {
+    FBInstant.ext.convertAccountAsync("facebook", response.authResponse.userID, response.authResponse.accessToken, function(error) {
+            if (error ==== null)
+                // success
+        });
+    });
+});
+
+```
+Once the account is updated the users profile etc will be available.
+
+## Getting the Users Profile Data
+To get the users profile data you can use the same process as IG:
+```
+var name = FBInstant.player.getName();
+var photo = FBInstant.player.getPhoto();
+var id = FBInstant.player.getID();
+```
+
+
 
 
