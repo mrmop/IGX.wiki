@@ -32,7 +32,7 @@ if (FBInstant.ext !== undefined)
     LibSocial.Facebook.Login(function(response) {
         FBInstant.ext.loginWithFacebookAccessTokenAsync(response.authResponse.accessToken).then(function(error, gamer) 
         {
-            if (error !== null)
+            if (error === null)
                 // Logged in with Facebook
         });
     });
