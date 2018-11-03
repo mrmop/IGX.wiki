@@ -1,1 +1,60 @@
-Coming soon
+IGX supports leaderboards in the same way as IG. Global and connected player leaderboards are supported but not context leaderboards.
+
+## Setting up Leaderboards
+There are currently no additional options available for setting up leaderboards. The leaderboard service is created in the same way as other services, e.g:
+
+```
+new LeaderboardsService("xtralife");
+```
+
+Note that if you called FBInstant.createDefaultServices() to create the default services then you should not recreate the leaderboards service module.
+
+## Submitting a Leaderboard Score
+Below is an example that shows how to submit a score:
+```
+FBInstant.getLeaderboardAsync(leaderboard_name)
+    .then(function(leaderboard) {
+        return leaderboard.setScoreAsync(score, meta);
+    }).then(function(entry) {
+        // Score saved
+    }).catch(function(error) {
+        // Error saving score
+    });
+```
+
+## Retrieving a Leaderboard Score
+Below is an example that shows how to retrieve a score:
+FBInstant.getLeaderboardAsync(leaderboard_name)
+    .then(function(leaderboard)
+    {
+        return leaderboard.getPlayerEntryAsync();
+    }).then(function(entry) {
+        // entry contains player score info
+    }).catch(function(error) {
+        // Error retrieving score
+    });
+
+## Retrieving a Global Leaderboard
+Below is an example that shows how to retrieve a leaderboard:
+FBInstant.getLeaderboardAsync(leaderboard_name)
+    .then(function(leaderboard) {
+        return leaderboard.getEntriesAsync(count, start);
+    }).then(function(entries) {
+        // entries contains the leaderboard entries
+    }).catch(function(error) {
+        // Error retrieving leaderboard
+    });
+
+## Retrieving a Connected Player Leaderboard
+Below is an example that shows how to retrieve a leaderboard:
+FBInstant.getLeaderboardAsync(leaderboard_name)
+    .then(function(leaderboard) {
+        return leaderboard.getConnectedPlayerEntriesAsync(count, start);
+    }).then(function(entries) {
+        // entries contains the connected player leaderboard entries
+    }).catch(function(error) {
+        // Error retrieving leaderboard
+    });
+
+
+
