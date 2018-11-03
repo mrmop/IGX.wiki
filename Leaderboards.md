@@ -1,7 +1,13 @@
 IGX supports leaderboards in the same way as IG. Global and connected player leaderboards are supported but not context leaderboards.
 
 ## Setting up Leaderboards
-There are currently no additional options available for setting up leaderboards. The leaderboard service is created in the same way as other services, e.g:
+The following options can be set up for leaderboards:
+```
+FBInstant.options.leaderboardOptions.sortOrder = "hightolow"; // Default
+```
+We can set the sort order of the leaderboard from high to low or low to high.
+
+The leaderboard service is created in the same way as other services, e.g:
 
 ```
 new LeaderboardsService("xtralife");
