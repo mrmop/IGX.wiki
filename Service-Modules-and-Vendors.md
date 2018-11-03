@@ -23,4 +23,15 @@ or
 ```
 new AdsService("gamedistribution");
 ```
+## Supported vendors
+<ul>
+<li>xtralife - Provides GameService, StorageService, UserService, LeaderboardsService, MessagingService, ReferralService</li>
+<li>crazygames - Provides AdsService</li>
+<li>gamedistribution - Provides AdsService</li>
+<li>adinplay - Provides AdsService</li>
+<li>google - Provides AnalyticsService</li>
+<li>paypal - Provides PaymentsService</li>
+<li>generic - Provides ShareService</li>
+</ul>
 
+Additional vendors will be added over time.
