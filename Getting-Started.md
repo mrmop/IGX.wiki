@@ -27,7 +27,7 @@ new UserService("xtralife");
 new LeaderboardsService("xtralife");
 new MessagingService("xtralife");
 new ReferralService("xtralife");
-new ShareService("generic");*/
+new ShareService("generic");
 new AnalyticsService("google");
 new AdsService("crazygames");
 new PaymentsService("paypal");
