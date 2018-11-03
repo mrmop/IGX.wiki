@@ -2,6 +2,7 @@ Connected players are users that play the game and are friends with the user. Le
 
 ## Adding a Friend
 You can add another user as a friend if you have their gamer ID:
+```
 if (FBInstant.ext !== undefined)
 {
     FBInstant.ext.addFriendAsync(gamer_id).then(function(success) {
@@ -9,6 +10,7 @@ if (FBInstant.ext !== undefined)
            // Friend added
     });
 }
+```
 Passing gamer ID's around can be done a variety of ways, you can:
 <ul>
 <li>Share a link which contains the users game id. When the recipient clicks the link they can add the sender as a friend</li>
