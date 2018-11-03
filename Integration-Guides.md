@@ -13,6 +13,7 @@ new AdsService("crazygames");	// Use CrazyGames portal ads
 Create a game in the Crazy Games dashboard and upload your game files.
 
 Note that preloading ads is not possible using the Crazy Games SDK so calls to loadAsync() will return successfully. Finally, ensure that you read the <a href="https://developer.crazygames.com/sdk#Guidelines">Crazy Games guidelines</a>
+
 ##Integrating Game Distribution
 To integrate Game Distribution, sign up and create a <a href="https://developer.gamedistribution.com">developer account</a>
 
@@ -27,7 +28,7 @@ new AdsService("gamedistribution");	// Use Game Distribution ads
 ```
 Note that preloading ads is not possible using the Game Distribution SDK so calls to loadAsync() will return successfully. 
 
-<h2>Integrating Google Analytics</h2>
+##Integrating Google Analytics
 To integrate Google Analytics, sign up and create a <a href="https://analytics.google.com">Google Analytics account</a> then go to the Admin section of Google Analytics and create a property for your game. You will be given a trackingId.
 
 In code, after you create the Game Service, create the analytics service like this:
@@ -37,7 +38,7 @@ In code, after you create the Game Service, create the analytics service like th
 ```
 You can view the events sent from your game in the Events section in Google Analytics.
 
-<h2>Integrating PayPal Checkout Payments</h2>
+##Integrating PayPal Checkout Payments
 To integrate PayPal Checkout you will need to begin by creating an app on PayPal at https://developer.paypal.com/developer/applications/. Once yuou have an app you will be given a client ID for sandbox and a client ID for production. Whilst testing use the sandbox client ID as this enables you to use sandbox test users for trying out the implementation. Once you have these details you will need to set some information in FBInstant.options.paymentsOptions section, e.g.:
 ```
 FBInstant.options.paymentsOptions.devMode = "sandbox";	// Set sandbox mode
