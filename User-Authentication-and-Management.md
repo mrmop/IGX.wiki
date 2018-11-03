@@ -105,6 +105,28 @@ FBInstant.ext.setProfileAsync({displayName: "new_name"}).then(function() {
 ```
 This offers an easy way for anonymous users that do not connect via a social account to be able to customise their game.
 
+## Checking Users Login Status
+You can check the users login status as follows:
+```
+if (FBInstant.ext.isLoggedIn())
+{
+    // User is logged in
+}
+```
+You can also get the type of login that the user has logged in with:
+```
+var login_type = FBInstant.ext.getLoginType();
+```
+## Getting user Registration Date
+You can determine when the user created their account:
+```
+var account_date = FBInstant.ext.getRegistrationDate();
+```
+## Determine Games the User Is Playing
+You can determine which games the logged in player is playing as follows:
+```
+var games = FBInstant.ext.getGames(); // Returns an array of UserService.Game
+```
 
 
 
