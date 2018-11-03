@@ -12,14 +12,14 @@ IGX was created to enable developers to maximise their development time and mone
 <h2>What features are available?</h2>
 The following features are available:
 <ul>
-<li>Initialisation including entry point data via the url</li>
-<li>User login / management (anonymous, credentials, Facebook and shortcode logins)</li>
+<li>Initialisation including <a href="https://github.com/mrmop/IGX/wiki/Social-Sharing">entry point data</a> via the url</li>
+<li><a href="https://github.com/mrmop/IGX/wiki/User-Authentication-and-Management">User login / management (anonymous, credentials, Facebook and shortcode logins)</a></li>
 <li>User data persistence on server</li>
-<li>Facebook sharing</li>
-<li>Leaderboards</li>
-<li>Interstitial and Rewarded adverts</li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Social-Sharing">Facebook sharing</a></li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Leaderboards">Leaderboards</a></li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Interstitial and Rewarded adverts</a></li>
 <li>Analytics</li>
-<li>Payments</li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Payments</a></li>
 </ul>
 
 <h2>What other features are available?</h2>
