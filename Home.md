@@ -18,7 +18,7 @@ The following features are available:
 <li><a href="https://github.com/mrmop/IGX/wiki/Social-Sharing">Facebook sharing</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Leaderboards">Leaderboards</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Interstitial and Rewarded adverts</a></li>
-<li>Analytics</li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Analytics">Analytics</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Payments</a></li>
 </ul>
 
