@@ -9,6 +9,7 @@ FBInstant.options.apiSecret = "Your games Xtralife secret";
 FBInstant.options.devMode = "sandbox";
 FBInstant.createDefaultServices("xtralife");	// Use Xtralife back-end by default
 ```
+Its worth noting that you should not mix sandbox and production environments. Creating a user in the production environment after creating the user in the sandbox on the same domain in the same browser will cause conflicts. If you switch between sandbox and production on the same domain with the same browser then you should clear the gamerData located in local storage.
 
 ## Integrating Crazy Games (Ad Service)
 To integrate Crazy Games, sign up and create a <a href"https://developer.crazygames.com">developer account</a>
