@@ -79,7 +79,16 @@ LibSocial.Facebook.Login(function(response) {
 });
 
 ```
-Once the account is updated the users profile etc will be available.
+Once the account is updated the users social profile will be available.
+
+## Logging the User Out
+The user can be logged out as follows:
+```
+FBInstant.ext.logoutAsync(function(error) {
+    if (error ==== null)
+        // success
+});
+```
 
 ## Getting the Users Profile Data
 To get the users profile data you can use the same process as IG:
