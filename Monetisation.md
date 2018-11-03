@@ -114,8 +114,29 @@ Before we can perform any purchases we need to ensure that purchasing is support
 ```
 var supportedAPIs = FBInstant.getSupportedAPIs();
 if (supportedAPIs.includes("payments.purchaseAsync"))
-   this.purchasingSupported = true;
     // Purchasing is supported
+```
+## Retrieving a list of products
+Below is an example that shows how to query the list of available products:
+```
+    FBInstant.payments.getCatalogAsync().then(function(catalog)
+    {
+        if (done_callback !== undefined)
+            done_callback(catalog);
+    });
 ```
 
 ## Purchasing a product
+Below is an example that shows how to begin the purchase process:
+```
+FBInstant.payments.purchaseAsync(
+{
+    productID: product_id,
+    developerPayload: payload, // payload is not supported by most vendors
+}).then(function(purchase)
+{
+    // Purchase successful
+}).catch(function(e) {
+    // Purchase error
+});
+```
