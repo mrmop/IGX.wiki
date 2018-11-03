@@ -14,7 +14,7 @@ The following features are available:
 <ul>
 <li><a href="https://github.com/mrmop/IGX/wiki/Getting-Started">Initialisation</a> including <a href="https://github.com/mrmop/IGX/wiki/Social-Sharing">entry point data</a> via the url</li>
 <li><a href="https://github.com/mrmop/IGX/wiki/User-Authentication-and-Management">User login / management (anonymous, credentials, Facebook and shortcode logins)</a></li>
-<li>User data persistence on server</li>
+<li><a href="https://github.com/mrmop/IGX/wiki/Data-Persistence">User data persistence on server</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Social-Sharing">Facebook sharing</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Leaderboards">Leaderboards</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Interstitial and Rewarded adverts</a></li>
