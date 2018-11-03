@@ -1,0 +1,1 @@
+IGX supports logging of user events via the Analytics Service.
