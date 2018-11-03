@@ -22,7 +22,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard) {
         return leaderboard.setScoreAsync(score, meta);
     }).then(function(entry) {
-        // Score saved
+        // Score saved, entry contains a LeaderboardsService.LbdEntry
     }).catch(function(error) {
         // Error saving score
     });
@@ -36,7 +36,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     {
         return leaderboard.getPlayerEntryAsync();
     }).then(function(entry) {
-        // entry contains player score info
+        // entry contains a LeaderboardsService.LbdEntry
     }).catch(function(error) {
         // Error retrieving score
     });
@@ -49,7 +49,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard) {
         return leaderboard.getEntriesAsync(count, start);
     }).then(function(entries) {
-        // entries contains the leaderboard entries
+        // entries contains a collection of LeaderboardsService.LbdEntry
     }).catch(function(error) {
         // Error retrieving leaderboard
     });
@@ -62,7 +62,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
     .then(function(leaderboard) {
         return leaderboard.getConnectedPlayerEntriesAsync(count, start);
     }).then(function(entries) {
-        // entries contains the connected player leaderboard entries
+        // entries contains a collection of connected player LeaderboardsService.LbdEntry
     }).catch(function(error) {
         // Error retrieving leaderboard
     });
