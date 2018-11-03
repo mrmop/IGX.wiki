@@ -23,11 +23,11 @@ new AdsService("crazygames");
 ## Checking availability of adverts
 Before we can request any adverts we need to ensure that adverts are supported:
 ```
-    var supportedAPIs = FBInstant.getSupportedAPIs();
-    if (supportedAPIs.includes("getInterstitialAdAsync"))
-        // Interstitial ads are supported
-    if (supportedAPIs.includes("getRewardedVideoAsync"))
-        // Rewaraded video ads are supported
+var supportedAPIs = FBInstant.getSupportedAPIs();
+if (supportedAPIs.includes("getInterstitialAdAsync"))
+    // Interstitial ads are supported
+if (supportedAPIs.includes("getRewardedVideoAsync"))
+    // Rewaraded video ads are supported
 ```
 
 ## Requesting and displaying adverts
@@ -47,12 +47,12 @@ FBInstant.getInterstitialAdAsync(placement_id,
 ```
 An example showing how to play an interstitial advert:
 ```
-    preloadedAd.showAsync()
-    .then(function() {
-        // Ad shown
-    }).catch(function(e) {
-        // Error showing ad
-    });
+preloadedAd.showAsync()
+.then(function() {
+    // Ad shown
+}).catch(function(e) {
+    // Error showing ad
+});
 ```
 
 
