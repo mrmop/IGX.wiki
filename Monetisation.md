@@ -92,7 +92,7 @@ Depending upon which payments provider you choose you will need to provide diffe
 FBInstant.options.paymentsOptions.products["product1"] = new PaymentsService.Product("Product1", "product1", "My first product", "", 1, "USD");
 FBInstant.options.paymentsOptions.products["product2"] = new PaymentsService.Product("Product2", "product2", "My second product", "", 1, "USD");
 ```
-The constructor to product accepts the following
+The constructor to Product accepts the following
 <ul>
 <li>title</li>
 <li>product_id</li>
@@ -101,6 +101,8 @@ The constructor to product accepts the following
 <li>price</li>
 <li>currency_code</li>
 </ul>
+
+Note that not all in-app purchasing vendors will utilise all of these Product properties.
 
 Once all purchasing options are set up you can create an instant of the PaymentsService module for your chosen payments vendor. Lets take a look at an example which creates a payment service that is serviced by PayPal Checkout.
 ```
