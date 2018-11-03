@@ -1,4 +1,16 @@
-## Integrating Crazy Games
+## Integrating Crazy Games (Game Service, Storage Service, User Service, Leaderboards Service, Messaging Service, Referral Service)
+The default back-end used by IGX is <a href="http://xtralife.cloud/">Xtralife</a>, you will need to create a free account and add a game to obtain an API key and secret to use the API.
+Once you have an account and have added a game to the system you will be given an API key and secret which you can use to access back-end features.
+
+To set Xtralife up in code use:
+```
+FBInstant.options.apiKey = "Your games Xtralife key";
+FBInstant.options.apiSecret = "Your games Xtralife secret";
+FBInstant.options.devMode = "sandbox";
+FBInstant.createDefaultServices("xtralife");	// Use Xtralife back-end by default
+```
+
+## Integrating Crazy Games (Ad Service)
 To integrate Crazy Games, sign up and create a <a href"https://developer.crazygames.com">developer account</a>
 Add the following script to your index.html:
 ```
@@ -14,7 +26,7 @@ Create a game in the Crazy Games dashboard and upload your game files.
 
 Note that preloading ads is not possible using the Crazy Games SDK so calls to loadAsync() will return successfully. Finally, ensure that you read the <a href="https://developer.crazygames.com/sdk#Guidelines">Crazy Games guidelines</a>
 
-## Integrating Game Distribution
+## Integrating Game Distribution (Ad Service)
 To integrate Game Distribution, sign up and create a <a href="https://developer.gamedistribution.com">developer account</a>
 
 Create a game in the Game Distribution dashboard and copy the Game ID in the Upload section.
@@ -28,7 +40,7 @@ new AdsService("gamedistribution");	// Use Game Distribution ads
 ```
 Note that preloading ads is not possible using the Game Distribution SDK so calls to loadAsync() will return successfully. 
 
-## Integrating Google Analytics
+## Integrating Google Analytics  (Analytics Service)
 To integrate Google Analytics, sign up and create a <a href="https://analytics.google.com">Google Analytics account</a> then go to the Admin section of Google Analytics and create a property for your game. You will be given a trackingId.
 
 In code, after you create the Game Service, create the analytics service like this:
@@ -38,7 +50,7 @@ new AnalyticsService("google");	// Use Google Analytics
 ```
 You can view the events sent from your game in the Events section in Google Analytics.
 
-## Integrating PayPal Checkout Payments
+## Integrating PayPal Checkout Payments (Payments Service)
 To integrate PayPal Checkout you will need to begin by creating an app on PayPal at https://developer.paypal.com/developer/applications/. Once you have an app you will be given a client ID for sandbox and a client ID for production. Whilst testing use the sandbox client ID as this enables you to use sandbox test users for trying out the implementation. Once you have these details you will need to set some information in FBInstant.options.paymentsOptions section, e.g.:
 ```
 FBInstant.options.paymentsOptions.devMode = "sandbox";	                      // Set sandbox mode
