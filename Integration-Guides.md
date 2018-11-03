@@ -6,7 +6,7 @@ Add the following script to your index.html:
 ```
 Add the following code to set up the ad provider and create it:
 ```
-FBInstant.options.adsOptions.startedCallback = PauseAudio;		// Function that will be called to pause audio during ad playback
+FBInstant.options.adsOptions.startedCallback = PauseAudio;	// Function that will be called to pause audio during ad playback
 FBInstant.options.adsOptions.finishedCallback = ResumeAudio;	// Function that will be called to resume audio post ad playback
 new AdsService("crazygames");	// Use CrazyGames portal ads
 ```
@@ -22,7 +22,7 @@ Create a game in the Game Distribution dashboard and copy the Game ID in the Upl
 Add the following code to set up the ad provider and create it:
 ```
 FBInstant.options.adsOptions.appId = "ENTER YOUR GAME ID HERE";
-FBInstant.options.adsOptions.startedCallback = PauseAudio;		// Function that will be called to pause audio during ad playback
+FBInstant.options.adsOptions.startedCallback = PauseAudio;	// Function that will be called to pause audio during ad playback
 FBInstant.options.adsOptions.finishedCallback = ResumeAudio;	// Function that will be called to resume audio post ad playback
 new AdsService("gamedistribution");	// Use Game Distribution ads
 ```
@@ -33,32 +33,30 @@ To integrate Google Analytics, sign up and create a <a href="https://analytics.g
 
 In code, after you create the Game Service, create the analytics service like this:
 ```
-	FBInstant.options.analyticsOptions.trackingId = "PUT YOUR GOOGLE ANALYTICS TRACKING ID HERE";
-	new AnalyticsService("google");	// Use Google Analytics
+FBInstant.options.analyticsOptions.trackingId = "PUT YOUR GOOGLE ANALYTICS TRACKING ID HERE";
+new AnalyticsService("google");	// Use Google Analytics
 ```
 You can view the events sent from your game in the Events section in Google Analytics.
 
 ## Integrating PayPal Checkout Payments
-To integrate PayPal Checkout you will need to begin by creating an app on PayPal at https://developer.paypal.com/developer/applications/. Once yuou have an app you will be given a client ID for sandbox and a client ID for production. Whilst testing use the sandbox client ID as this enables you to use sandbox test users for trying out the implementation. Once you have these details you will need to set some information in FBInstant.options.paymentsOptions section, e.g.:
+To integrate PayPal Checkout you will need to begin by creating an app on PayPal at https://developer.paypal.com/developer/applications/. Once you have an app you will be given a client ID for sandbox and a client ID for production. Whilst testing use the sandbox client ID as this enables you to use sandbox test users for trying out the implementation. Once you have these details you will need to set some information in FBInstant.options.paymentsOptions section, e.g.:
 ```
-FBInstant.options.paymentsOptions.devMode = "sandbox";	// Set sandbox mode
-FBInstant.options.paymentsOptions.sandboxId = "YOUR PAYPAL SANDBOX ID";			// You sandbox client ID
-FBInstant.options.paymentsOptions.productionId = "YOUR PRODUCTION CLIENT ID";	// Not needed until you deploy to a production environment
+FBInstant.options.paymentsOptions.devMode = "sandbox";	                      // Set sandbox mode
+FBInstant.options.paymentsOptions.sandboxId = "YOUR PAYPAL SANDBOX ID";       // You sandbox client ID
+FBInstant.options.paymentsOptions.productionId = "YOUR PRODUCTION CLIENT ID"; // Not needed until you deploy to a production environment
 FBInstant.options.paymentsOptions.products["product1"] = new PaymentsService.Product("Product1", "product1", "My first product", "", 10, "USD");	// Add a product called product1 that the user can purchase
 ```
 In code, after you create the Game Service, create the analytics service like this:
 ```
-	new PaymentsService("paypal");
+new PaymentsService("paypal");
 ```
 
 Add the PayPal Checkout sdk to your index.html:
 ```
-	<script src='https://www.paypalobjects.com/api/checkout.js' data-version-4></script>
+<script src='https://www.paypalobjects.com/api/checkout.js' data-version-4></script>
 ```
-
 Finally you need to add a div after the canvas in your index.html which can host the PayPal button that will be used to make the purchase. By default this div is called 
-
 ```
-	<div id="paypal-button"></div>
+<div id="paypal-button"></div>
 ```
 For more PayPal options see lib_paypal.js
