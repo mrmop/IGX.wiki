@@ -1,4 +1,4 @@
-# Sharing data via the URL
+## Sharing data via the URL
 IGX supports sharing of the URL where the game is hosted along with information about the games state which is encoded into the URL. Any game launched from the shared URL will have access to the data that was shared via the entry point data.
 Below is an example that shows how to get data that was shared via the games URL:
 
