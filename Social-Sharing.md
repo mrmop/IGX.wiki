@@ -79,6 +79,15 @@ Facebook will scrape the url that you supply and use the OG tags located at the 
 </body>  
 </html>
 ```
+Note that many web portals do not support PHP index files so you will need to add your own generic custom OG tags to your index.html, e.g.:
+```
+	<meta property="og:type" content="article" />
+	<meta property='og:image' content='https://yourdomain.com/your_nice_image.jpg' />
+	<meta property='og:title' content='Your Game Name' />"
+	<meta property='og:description' content='<Enter a description here>' />"
+```
+You do lose the custom title and description but at least you can still have a meaningful share preview image.
+
 ## Sharing via Twitter
 IGX extensions provide sharing via Twitter, using the same set of options. To share data via Twitter we can call:
 ```
