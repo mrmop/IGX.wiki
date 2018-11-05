@@ -38,7 +38,7 @@ if (FBInstant.ext !== undefined)
     });
 }
 ```
-## Finding friends
+## Finding Users
 You can search for users by user name and email as follows:
 ```
 if (FBInstant.ext !== undefined)
