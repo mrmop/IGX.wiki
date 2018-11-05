@@ -1,5 +1,14 @@
 Connected players are users that play the game and are friends with the user. Leaderboards can also be scoped by connected players enabling friends to compete directly against each other for the top spots.
 
+## Getting Connected Players
+You can get a list of the users connected players as follows:
+```
+FBInstant.player.getConnectedPlayersAsync()
+.then(function(players) {
+    // players is a collection of UserService.Player objects
+});
+
+```
 ## Adding a Friend
 You can add another user as a friend if you have their gamer ID:
 ```
@@ -23,22 +32,19 @@ Users can also remove a friend from their connected players list:
 ```
 if (FBInstant.ext !== undefined)
 {
-    FBInstant.ext.addFriendAsync(gamer_id).then(function(success) {
+    FBInstant.ext.removeFriendAsync(gamer_id).then(function(success) {
         if (success)
            // Friend removed
     });
 }
 ```
-
-## Getting Connected Players
-You can get a list of the users connected players as follows:
+## Finding friends
+You can search for users by user name and email as follows:
 ```
-FBInstant.player.getConnectedPlayersAsync()
-.then(function(players) {
-    // players is a collection of UserService.Player objects
-});
-
+if (FBInstant.ext !== undefined)
+{
+    FBInstant.ext.listUsersAsync("myfriend", 0, 10, function(users) {
+        // users contains a list of all users that match
+    })
+}
 ```
-
-
-
