@@ -41,6 +41,24 @@ new AdsService("gamedistribution");	// Use Game Distribution ads
 ```
 Note that preloading ads is not possible using the Game Distribution SDK so calls to loadAsync() will return successfully. 
 
+## Integrating AdInPlay (Ad Service)
+To integrate AdInPlay, <a href="https://www.adinplay.com/">sign up and get approval</a>.
+
+Once you are approved you will be sent a custom URL that you should include in your index.html.
+You will also need to add a div after your canvas into your index.html called preroll that will contain the advert:
+```
+<div id="preroll"></div>
+```
+Add the following code to set up the ad provider and create it:
+```
+FBInstant.options.adsOptions.adWidth = 960;                     // The width of the ad holder (default is 960)
+FBInstant.options.adsOptions.adHeight = 540;                    // The height of the ad holder (default is 540)
+FBInstant.options.adsOptions.startedCallback = PauseAudio;	// Function that will be called to pause audio during ad playback
+FBInstant.options.adsOptions.finishedCallback = ResumeAudio;	// Function that will be called to resume audio post ad playback
+new AdsService("adinplay");	// Use AdInPlay ads
+```
+Note that preloading ads is not possible using AdInPlay SDK so calls to loadAsync() will return successfully. 
+
 ## Integrating Google Analytics  (Analytics Service)
 To integrate Google Analytics, sign up and create a <a href="https://analytics.google.com">Google Analytics account</a> then go to the Admin section of Google Analytics and create a property for your game. You will be given a trackingId.
 
