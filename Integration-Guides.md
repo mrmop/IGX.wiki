@@ -11,7 +11,7 @@ FBInstant.createDefaultServices("xtralife");	// Use Xtralife back-end by default
 ```
 Its worth noting that you should not mix sandbox and production environments. Creating a user in the production environment after creating the user in the sandbox on the same domain in the same browser will cause conflicts. If you switch between sandbox and production on the same domain with the same browser then you should clear the gamerData located in local storage.
 
-## Integrating Kongregate (User Service, Analytics Service, Payments Service)
+## Integrating Kongregate (User Service, Analytics Service, Payments Service, Share Service)
 In order to use Kongregate you must first create an account with <a href="https://developers.kongregate.com/">Kongregate</a>. Once you have a developer account you will be able to add and upload games to Kongregate and preview them before launching.
 
 To begin integration of Kongregate add the following script to you index file:
@@ -24,6 +24,7 @@ new GameService("kongregate");
 new UserService("kongregate");
 new AnalyticsService("kongregate");
 new PaymentsService("kongregate");
+new ShareService("kongregate");
 ```
 Or you can use the utility function:
 ```
