@@ -1,8 +1,8 @@
-## Integrating Xtralife (Game Service, Storage Service, User Service, Leaderboards Service, Messaging Service, Referral Service)
+## Integrating Xtralife (Storage Service, User Service, Leaderboards Service, Messaging Service, Referral Service)
 The default back-end used by IGX is <a href="http://xtralife.cloud/">Xtralife</a>, you will need to create a free account and add a game to obtain an API key and secret to use the API.
 Once you have an account and have added a game to the system you will be given an API key and secret which you can use to access back-end features.
 
-To set Xtralife up in code use:
+To set up Xtralife up in code use:
 ```
 FBInstant.options.apiKey = "Your games Xtralife key";
 FBInstant.options.apiSecret = "Your games Xtralife secret";
@@ -11,6 +11,24 @@ FBInstant.createDefaultServices("xtralife");	// Use Xtralife back-end by default
 ```
 Its worth noting that you should not mix sandbox and production environments. Creating a user in the production environment after creating the user in the sandbox on the same domain in the same browser will cause conflicts. If you switch between sandbox and production on the same domain with the same browser then you should clear the gamerData located in local storage.
 
+## Integrating Kongregate (User Service, Analytics Service, Payments Service)
+In order to use Kongregate you must first create an account with <a href="https://developers.kongregate.com/">Kongregate</a>. Once you have a developer account you will be able to add and upload games to Kongregate and preview them before launching.
+
+To begin integration of Kongregate add the following script to you index file:
+```
+<script src='https://cdn1.kongregate.com/javascripts/kongregate_api.js'></script>
+```
+To set up Kongregate up in code use:
+```
+new GameService("kongregate");
+new UserService("kongregate");
+new AnalyticsService("kongregate");
+new PaymentsService("kongregate");
+```
+Or you can use the utility function:
+```
+FBInstant.createDefaultServices("kongregate");
+```
 ## Integrating Crazy Games (Ad Service)
 To integrate Crazy Games, sign up and create a <a href"https://developer.crazygames.com">developer account</a>
 Add the following script to your index.html:
