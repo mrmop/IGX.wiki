@@ -26,6 +26,7 @@ new AdsService("gamedistribution");
 ## Supported vendors
 <ul>
 <li>xtralife - Provides GameService, StorageService, UserService, LeaderboardsService, MessagingService, ReferralService</li>
+<li>kongregate - Provides GameService, UserService, AnalyticsService, PaymentsService, ShareService</li>
 <li>crazygames - Provides AdsService</li>
 <li>gamedistribution - Provides AdsService</li>
 <li>adinplay - Provides AdsService</li>
