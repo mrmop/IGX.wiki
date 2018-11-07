@@ -103,7 +103,56 @@ FBInstant.shareTwitterAsync({
     // Sharing error
 });
 ```
+## Sharing via Kongregate
+Kongregate supports 3 types of sharing:
+<ul>
+<li>Invite share - Invites a player to play the game on Kongregate</li>
+<li>Feed share - Post to a player's wall on behalf of the game on Kongregate</li>
+<li>Shout share - Post a shout on the users profile page on Kongregate</li>
+</ul>
 
+A few additional options are available depending upon which method you use to share:
+
+```
+// Invite
+FBInstant.shareAsync({
+    type: "invite",
+    text: "Come and join me",
+    filter: "", // Filter can be blank (all players), played (already plays) or not_played (not played before)
+    data: { data: my_shared_data }
+})
+.then(function(){
+    // Shared successful
+}).catch(function(error) {
+    // Sharing error
+});
+```
+```
+// Feed
+FBInstant.shareAsync({
+    type: "feed",
+    image: "http://www.mydomain.com/awesome_image.jpg",
+    text: "I JUST SCORED 1 MILLION POINTS!",
+    data: { data: my_shared_data }
+})
+.then(function(){
+    // Shared successful
+}).catch(function(error) {
+    // Sharing error
+});
+```
+```
+// Feed
+FBInstant.shareAsync({
+    type: "shout",
+    text: "I JUST COMPLETED THE GAME!"
+})
+.then(function(){
+    // Shared successful
+}).catch(function(error) {
+    // Sharing error
+});
+```
 
 
 
