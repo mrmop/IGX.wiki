@@ -128,7 +128,7 @@ FBInstant.shareAsync({
 });
 ```
 ```
-// Feed
+// Shout
 FBInstant.shareAsync({
     type: "feed",
     image: "http://www.mydomain.com/awesome_image.jpg",
