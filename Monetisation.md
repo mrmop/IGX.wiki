@@ -87,7 +87,7 @@ If an error occurs during the preloading or showing of an advert the returned pr
 Users can purchase items from within your game using in-app purchases, this enables you to sell virtual products such as extra games, features and items to the user for real money.
 
 ## Setting up In-app Purchasing
-Depending upon which payments provider you choose you will need to provide different options to FBInstants.options.paymentsOptions. Whilst there are no set options and it will vary from vendor to vendor, you will always have to set up your products catalogue, e.g.:
+Depending upon which payments provider you choose you will need to provide different options to FBInstants.options.paymentsOptions. Some require you to set up the product catalogue client side (PayPal for example), e.g.:
 ```
 FBInstant.options.paymentsOptions.products["product1"] = new PaymentsService.Product("Product1", "product1", "My first product", "", 1, "USD");
 FBInstant.options.paymentsOptions.products["product2"] = new PaymentsService.Product("Product2", "product2", "My second product", "", 1, "USD");
