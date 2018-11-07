@@ -36,3 +36,11 @@ new AdsService("gamedistribution");
 </ul>
 
 Additional vendors will be added over time.
+
+## Supported API's
+Before you use functions within a service you should check that it is available. For example to query if it is safe to use FBInstant.shareAsync(), you can do the following:
+if (FBInstant.getSupportedAPIs().includes("shareAsync"))
+{
+    // Safe to use
+}
+```
