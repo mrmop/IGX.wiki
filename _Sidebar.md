@@ -20,4 +20,6 @@
 
 [User to User Messaging](https://github.com/mrmop/IGX/wiki/User-to-User-Messaging)
 
+[Chat](https://github.com/mrmop/IGX/wiki/Chat)
+
 [Integration Guides](https://github.com/mrmop/IGX/wiki/Integration-Guides)
