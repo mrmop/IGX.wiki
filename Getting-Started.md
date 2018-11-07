@@ -33,7 +33,7 @@ new AdsService("crazygames");
 new PaymentsService("paypal");
 ```
 
-If a vendor has been assigned to a specific service module then passing in the same vendor name will force the back-end assigned to that service module to be re-used. For example, "xtralife" in the above example will provide the back-end functionality for 6 services. Note that as the first 7 service modules use the same back-end and is the default, you can call the following to automatically take care of creating the first 7 modules for you, saving 7 lines of ugly code:
+If a vendor has been assigned to a specific service module then passing in the same vendor name will force the back-end assigned to that service module to be re-used. For example, "xtralife" in the above example will provide the back-end functionality for 6 services. Note that as the first 7 service modules use the same back-end and is the default, you can call the following to automatically take care of creating the first 7 modules for you, saving many lines of ugly code:
 
 ```
 if (FBInstant.ext !== undefined) // Make sure that IGX is available
