@@ -91,7 +91,7 @@ You do lose the custom title and description but at least you can still have a m
 ## Sharing via Twitter
 IGX extensions provide sharing via Twitter, using the same set of options. To share data via Twitter we can call:
 ```
-FBInstant.shareTwitterAsync({
+FBInstant.ext.shareTwitterAsync({
     intent: "INVITE",
     image: NULL,
     text: "i JUST SCORED 100 POINTS",
