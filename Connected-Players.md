@@ -48,3 +48,10 @@ if (FBInstant.ext !== undefined)
     })
 }
 ```
+Note that only some service providers provide access to user management, you should check if functionality is available by querying supported API's, e.g.:
+```
+if (FBInstant.getSupportedAPIs().includes("ext.listUsersAsync"))
+{
+    // Safe to use
+}
+```
