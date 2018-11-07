@@ -109,6 +109,7 @@ Kongregate supports 3 types of sharing:
 <li>Invite share - Invites a player to play the game on Kongregate</li>
 <li>Feed share - Post to a player's wall on behalf of the game on Kongregate</li>
 <li>Shout share - Post a shout on the users profile page on Kongregate</li>
+<li>Private share - Sends private message to user on Kongregate</li>
 </ul>
 
 A few additional options are available depending upon which method you use to share:
@@ -128,7 +129,7 @@ FBInstant.shareAsync({
 });
 ```
 ```
-// Shout
+// Feed
 FBInstant.shareAsync({
     type: "feed",
     image: "http://www.mydomain.com/awesome_image.jpg",
@@ -141,8 +142,9 @@ FBInstant.shareAsync({
     // Sharing error
 });
 ```
+
 ```
-// Feed
+// Shout
 FBInstant.shareAsync({
     type: "shout",
     text: "I JUST COMPLETED THE GAME!"
@@ -154,6 +156,19 @@ FBInstant.shareAsync({
 });
 ```
 
+
+```
+// Private
+FBInstant.shareAsync({
+    type: "private",
+    text: "CONGRATULATIONS YOU JUST BEAT THE GAME!"
+})
+.then(function(){
+    // Shared successful
+}).catch(function(error) {
+    // Sharing error
+});
+```
 
 
 
