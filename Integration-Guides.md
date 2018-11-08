@@ -111,3 +111,5 @@ Finally you need to add a div after the canvas in your index.html which can host
 <div id="paypal-button"></div>
 ```
 For more PayPal options see lib_paypal.js
+
+[![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
