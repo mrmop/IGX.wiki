@@ -22,4 +22,6 @@
 
 [Chat](https://github.com/mrmop/IGX/wiki/Chat)
 
+[Mixing Vendors](https://github.com/mrmop/IGX/wiki/Mixing-Vendors)
+
 [Integration Guides](https://github.com/mrmop/IGX/wiki/Integration-Guides)
