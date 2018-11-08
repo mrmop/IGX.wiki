@@ -5,8 +5,10 @@ Services can be mixed although its not straight forward to mix for example two l
 FBInstant.options.apiKey = "Your games Xtralife key";
 FBInstant.options.apiSecret = "Your games Xtralife secret";
 FBInstant.options.devMode = "sandbox";
+
 // Create the Kongregate default services
 FBInstant.createDefaultServices("kongregate");
+
 // Create the Xtralife leaderboard service
 new LeaderboardsService("xtralife");
 
@@ -16,6 +18,7 @@ if (GameService.instance.name === "kongregate")
     // Initialise the xtralife game service
     var service = LeaderboardsService.instance.service;
     service.Init({ apiKey: FBInstant.options.apiKey, apiSecret: FBInstant.options.apiSecret, devMode: FBInstant.options.devMode });
+
     // Log in to Xtralife
     service.Login(true, function(error, data) {
         // Set the players xtralife display name to the same their Konegrgate profile name
