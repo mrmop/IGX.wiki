@@ -42,3 +42,6 @@ The layer also includes additional functionality that is available outside of th
 <li>Contexts</li>
 <li>Portal specific services</li>
 </ul>
+
+## Community
+Join the <a href="https://www.facebook.com/IGXSDK/">IGX SDK community on Facebook</a>.
