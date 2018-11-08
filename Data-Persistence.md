@@ -30,3 +30,6 @@ FBInstant.player.getDataAsync(["best_scores", "name"])
     // Error loading data
 });
 ```
+***
+Help keep this project alive by donating
+[![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
