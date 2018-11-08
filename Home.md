@@ -33,6 +33,7 @@ The layer also includes additional functionality that is available outside of th
 <li>Add / remove / find friends</li>
 <li>Real time user to user messaging</li>
 <li>Referral system</li>
+<li>User chat</li>
 <li>Sharing on Twitter</li>
 </ul>
 
