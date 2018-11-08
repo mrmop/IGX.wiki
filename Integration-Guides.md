@@ -112,6 +112,7 @@ Finally you need to add a div after the canvas in your index.html which can host
 ```
 For more PayPal options see lib_paypal.js
 
-## Donations
+
+***
 Help keep this project alive by donating
 [![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
