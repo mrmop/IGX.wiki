@@ -10,6 +10,7 @@ IGX is designed in way that allows different portions of functionality provided 
 <li>AnalyticsService - Provides access to analytics</li>
 <li>AdsService - Provides access to monetisation with adverts</li>
 <li>PaymentsService - Provides access to monetisation with in-app purchases</li>
+<li>ChatService - Provides access to user to user chat</li>
 </ul>
 
 Each service module may have a variety of different back-ends that provide the actual implementation of the service. A back-end provider is called a vendor. For example, the AdsService can use the CrazyGames or GameDistribution vendors to provide the back-end functionality.
@@ -26,7 +27,7 @@ new AdsService("gamedistribution");
 ## Supported vendors
 <ul>
 <li>xtralife - Provides GameService, StorageService, UserService, LeaderboardsService, MessagingService, ReferralService</li>
-<li>kongregate - Provides GameService, UserService, AnalyticsService, PaymentsService, ShareService</li>
+<li>kongregate - Provides GameService, UserService, AnalyticsService, PaymentsService, ShareService, ChatService</li>
 <li>crazygames - Provides AdsService</li>
 <li>gamedistribution - Provides AdsService</li>
 <li>adinplay - Provides AdsService</li>
