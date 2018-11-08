@@ -33,3 +33,6 @@ FBInstant.ext.chatSendAsync({message: "Hello", username: "username1"}).then(func
 ```
 
 Note that creating the Kongregate service provider via createDefaultServices() automatically creates a chat service for you.
+***
+Help keep this project alive by donating
+[![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
