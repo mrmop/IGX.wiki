@@ -32,7 +32,7 @@ Or you can use the utility function:
 FBInstant.createDefaultServices("kongregate");
 ```
 ## Integrating Crazy Games (Ad Service)
-To integrate Crazy Games, sign up and create a <a href"https://developer.crazygames.com">developer account</a>
+To integrate Crazy Games, sign up and create a <a href="https://developer.crazygames.com">developer account</a>
 Add the following script to your index.html:
 ```
 <script src="https://sdk.crazygames.com/crazygames-sdk-v1.js"></script>
