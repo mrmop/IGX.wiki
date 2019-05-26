@@ -25,3 +25,6 @@
 [Mixing Vendors](https://github.com/mrmop/IGX/wiki/Mixing-Vendors)
 
 [Integration Guides](https://github.com/mrmop/IGX/wiki/Integration-Guides)
+
+[Deploying to Mobile](https://github.com/mrmop/IGX/wiki/Deploying-to-Mobile)
+
