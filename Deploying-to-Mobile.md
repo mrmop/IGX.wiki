@@ -20,12 +20,12 @@ IGX now supports deployment of IGX compatible web games to Android and iOS platf
 
 As far as your code is concerned you simply need to call functions in the IGX SDK and don't generally have to tinker with any Unity code.
 
-## Installation an Setup
+## Installation and Setup
 To deploy your games to mobile using IGX Unity you will need to:
 <ul>
 <li>Create a new Unity project</li>
 <li><a href="https://docs.uniwebview.com/">Install UniWebView</a></li>
-<li>Create a folder in your Unity projects Assets folder called StreamingAssets and copy your game files into there. Note that index.html MUST be the games entry point<li>
+<li>Create a folder in your Unity projects Assets folder called StreamingAssets and copy your game files into there. Note that index.html MUST be the games entry point</li>
 <li>Create a scene</li>
 <li>Import igx.unitypackage</li>
 <li>Drag the IGX prefab into your created scene and dave the scene</li>
