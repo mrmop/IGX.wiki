@@ -32,13 +32,13 @@ To locate ad ID's go to Unity Dashboard->Develop->Go to Ads and then Settings->P
 Admob is also supported but that is currently work in progress.
 
 ## In-app purchasing
-If you plan on using in-app purchasing in your game then you will need to install and set up Unity in-app purchasing. You will also need to set up your products on the app store side. In-app purchasing is disabled by default and you will need to be enabled by defining __IGX_PURCHASING_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
+If you plan on using in-app purchasing in your game then you will need to install and set up Unity in-app purchasing. You will also need to set up your products on the app store side. In-app purchasing is disabled by default and you will need to enable it by defining __IGX_PURCHASING__ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
 
 ## Native sharing
-In order to use native sharing you will need to install a Unity plugin called <a href="https://assetstore.unity.com/packages/tools/integration/native-share-for-android-ios-112731">Native Share for Unity</a>. Native sharing enables you to allow your users to share screen shots / images and text via social media, messaging etc.. Native sharing is disabled by default and you will need to enable it by defining _IGX_SHARING_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
+In order to use native sharing you will need to install a Unity plugin called <a href="https://assetstore.unity.com/packages/tools/integration/native-share-for-android-ios-112731">Native Share for Unity</a>. Native sharing enables you to allow your users to share screen shots / images and text via social media, messaging etc.. Native sharing is disabled by default and you will need to enable it by defining __IGX_SHARING__ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
 
 ## Social login and leaderboards
-Social login / leaderboards for iOS Game Centre is available out of the box. If you would like to include Google Play Games for Android then you will need to import and set up <a href="https://github.com/playgameservices/play-games-plugin-for-unity/tree/master/current-build">Google Play Games for Unity</a> and set this up in the Google Play dashboard. GPG is disabled by default and you will need to enable it by defining _IGX_GPG_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
+Social login / leaderboards for iOS Game Centre is available out of the box. If you would like to include Google Play Games for Android then you will need to import and set up <a href="https://github.com/playgameservices/play-games-plugin-for-unity/tree/master/current-build">Google Play Games for Unity</a> and set this up in the Google Play dashboard. GPG is disabled by default and you will need to enable it by defining __IGX_GPG__ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols. GPG is not available for iOS and should be disabled.
 
 ## Minimum OS versions:
 <ul>
