@@ -17,7 +17,7 @@ To deploy your games to mobile using IGX Unity you will need to:
 <li>Create a folder in your Unity projects Assets folder called StreamingAssets and copy your game files into there. Note that index.html MUST be the games entry point</li>
 <li>Create a scene</li>
 <li>Import igx.unitypackage</li>
-<li>Drag the IGX prefab into your created scene and dave the scene</li>
+<li>Drag the IGX prefab into your created scene and save the scene</li>
 <li>In your index.html or in one of you source files you need to initialise IGX by calling FBInstant.createDefaultServices("unity");</li>
 </ul>
 You now have a project all set up and ready to deploy
@@ -32,7 +32,7 @@ To locate ad ID's go to Unity Dashboard->Develop->Go to Ads and then Settings->P
 Admob is also supported but that is currently work in progress.
 
 ## In-app purchasing
-If you plan on using in-app purchasing in your game then you will need to install and set up Unity in-app purchasing. You will also need to set up your products on the app store side. In-app purchasing is disabled by default and you will need to be enabled by defining _IGX_PURCHASING_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
+If you plan on using in-app purchasing in your game then you will need to install and set up Unity in-app purchasing. You will also need to set up your products on the app store side. In-app purchasing is disabled by default and you will need to be enabled by defining __IGX_PURCHASING_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
 
 ## Native sharing
 In order to use native sharing you will need to install a Unity plugin called <a href="https://assetstore.unity.com/packages/tools/integration/native-share-for-android-ios-112731">Native Share for Unity</a>. Native sharing enables you to allow your users to share screen shots / images and text via social media, messaging etc.. Native sharing is disabled by default and you will need to enable it by defining _IGX_SHARING_ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols.
