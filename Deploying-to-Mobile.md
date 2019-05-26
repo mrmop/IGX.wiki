@@ -9,17 +9,6 @@ IGX now supports deployment of IGX compatible web games to Android and iOS platf
 
 As far as your code is concerned you simply need to call functions in the IGX SDK and don't generally have to tinker with any Unity code.
 
-## Introduction
-IGX now supports deployment of IGX compatible web games to Android and iOS platforms using Unity 3D as an intermediary. IGX games are hosted in a web view (provided by UniWebView). Unity IGX consists of multiple parts, these include:
-
-<ul>
-<li>Unity code which is called from the JS side, this provides native platform functionality</li>
-<li>A JS lib which communicates with Unity</li>
-<li>Various plug-ins, some optional</li>
-</ul>
-
-As far as your code is concerned you simply need to call functions in the IGX SDK and don't generally have to tinker with any Unity code.
-
 ## Installation and Setup
 To deploy your games to mobile using IGX Unity you will need to:
 <ul>
