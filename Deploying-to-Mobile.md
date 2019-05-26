@@ -9,6 +9,19 @@ IGX now supports deployment of IGX compatible web games to Android and iOS platf
 
 As far as your code is concerned you simply need to call functions in the IGX SDK and don't generally have to tinker with any Unity code.
 
+## Features
+<ul>
+<li>Adverts via Unity Ads (Admob is work in progress)</li>
+<li>In-app purchasing</li>
+<li>Social login via Game Centre and Google Play Games</li>
+<li>Leaerboards via Game Centre and Google Play Games</li>
+<li>Native sharing</li>
+<li>Analytics via Unity</li>
+<li>Open external URL's</li>
+<li>File uploads</li>
+<li>Localisation support</li>
+</ul>
+
 ## Installation and Setup
 To deploy your games to mobile using IGX Unity you will need to:
 <ul>
