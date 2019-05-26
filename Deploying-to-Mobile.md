@@ -13,7 +13,7 @@ As far as your code is concerned you simply need to call functions in the IGX SD
 To deploy your games to mobile using IGX Unity you will need to:
 <ul>
 <li>Create a new Unity project</li>
-<li><a href="https://docs.uniwebview.com/">Install UniWebView</a></li>
+<li><a href="https://assetstore.unity.com/packages/tools/network/uniwebview-3-92605">Install UniWebView</a></li>
 <li>Create a folder in your Unity projects Assets folder called StreamingAssets and copy your game files into there. Note that index.html MUST be the games entry point</li>
 <li>Create a scene</li>
 <li>Import igx.unitypackage</li>
