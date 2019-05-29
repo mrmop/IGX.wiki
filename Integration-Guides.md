@@ -111,7 +111,8 @@ Finally you need to add a div after the canvas in your index.html which can host
 <div id="paypal-button"></div>
 ```
 For more PayPal options see lib_paypal.js
-
+## Integrating with Unity
+Unity integration is a little more in-depth as it involves deploying to mobile. You can read the <a href="https://github.com/mrmop/IGX/wiki/Deploying-to-Mobile">Deploying to Mobile guide</a>.
 
 ***
 Help keep this project alive by donating
