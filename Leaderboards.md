@@ -69,6 +69,13 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
 ```
 ## Collecting New Leaderboard Data
 Its worth thinking about your user and the server when collecting new leaderboard information. Its not generally wise to collect fresh leaderboard inside of a loop because it will hammer both the user and the server. Try to only collect new leaderboard data every few minutes.
+
+## Showing leaderboards
+Some vendors allow you to show leaderboards using their own UI or native UI, for example Unity allows you to show Google Play Games and Game Centre leaderboards. This functionality is available via an extension function:
+```
+FBInstant.ext.showLeaderboard(options); // option is currently unused
+```
+
 ***
 Help keep this project alive by donating
 [![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
