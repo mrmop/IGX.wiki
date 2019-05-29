@@ -13,7 +13,7 @@ IGX is designed in way that allows different portions of functionality provided 
 <li>ChatService - Provides access to user to user chat</li>
 </ul>
 
-Each service module may have a variety of different back-ends that provide the actual implementation of the service. A back-end provider is called a vendor. For example, the AdsService can use the CrazyGames or GameDistribution vendors to provide the back-end functionality.
+Each service module may have a variety of different back-ends that provide the actual implementation of the service. A back-end provider is called a vendor. For example, the AdsService can use the Unity, CrazyGames or GameDistribution vendors to provide the back-end functionality.
 
 When creating the service module you can inform IGX which vendor you intend to use, e.g.:
 
@@ -34,6 +34,8 @@ new AdsService("gamedistribution");
 <li>google - Provides AnalyticsService</li>
 <li>paypal - Provides PaymentsService</li>
 <li>generic - Provides ShareService</li>
+<li>unity - Provides GameService, StorageService, UserService, LeaderboardsService, AnalyticsService, PaymentsService, ShareService</li>
+
 </ul>
 
 Additional vendors will be added over time.
