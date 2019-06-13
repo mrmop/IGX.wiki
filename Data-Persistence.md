@@ -15,7 +15,7 @@ var data = {
     best_scores: [100, 200],
     name: "Mat",
 };
-FBInstant.player.setDataAsync(data_object)
+FBInstant.player.setDataAsync(data)
 .then(function() {
 });
 ```
