@@ -25,6 +25,7 @@ The following features are available:
 <li><a href="https://github.com/mrmop/IGX/wiki/Analytics">Analytics</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Monetisation">Payments</a></li>
 <li><a href="https://github.com/mrmop/IGX/wiki/Deploying-to-Mobile">Deployment to Android and iOS</a></li>
+<li><a href="https://github.com/mrmop/IGX/wiki/On-Device-Debug-Console-Logging">On device debug console logging</a></li>
 </ul>
 
 <h2>What other features are available?</h2>
@@ -41,6 +42,7 @@ The layer also includes additional functionality that is available outside of th
 <li>User chat</li>
 <li>Sharing on Twitter and other networks</li>
 <li>File upload</li>
+<li>On device debug console logging</li>
 </ul>
 
 <h2>What features will be coming?</h2>
