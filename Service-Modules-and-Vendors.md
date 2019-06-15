@@ -11,6 +11,7 @@ IGX is designed in way that allows different portions of functionality provided 
 <li>AdsService - Provides access to monetisation with adverts</li>
 <li>PaymentsService - Provides access to monetisation with in-app purchases</li>
 <li>ChatService - Provides access to user to user chat</li>
+<li>DebugService - Provides on device console logging debugging</li>
 </ul>
 
 Each service module may have a variety of different back-ends that provide the actual implementation of the service. A back-end provider is called a vendor. For example, the AdsService can use the Unity, CrazyGames or GameDistribution vendors to provide the back-end functionality.
@@ -34,7 +35,7 @@ new AdsService("gamedistribution");
 <li>google - Provides AnalyticsService</li>
 <li>paypal - Provides PaymentsService</li>
 <li>generic - Provides ShareService</li>
-<li>unity - Provides GameService, StorageService, UserService, LeaderboardsService, AnalyticsService, PaymentsService, ShareService</li>
+<li>unity - Provides GameService, StorageService, UserService, LeaderboardsService, AnalyticsService, PaymentsService, ShareService, DebugService</li>
 
 </ul>
 
