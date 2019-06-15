@@ -28,3 +28,4 @@
 
 [Deploying to Mobile](https://github.com/mrmop/IGX/wiki/Deploying-to-Mobile)
 
+[On Device Debug Console Logging](https://github.com/mrmop/IGX/wiki/On-Device-Debug-Console-Logging)
