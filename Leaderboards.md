@@ -14,6 +14,7 @@ new LeaderboardsService("xtralife");
 ```
 
 Note that if you called FBInstant.createDefaultServices() to create the default services then you should not recreate the leaderboards service module.
+Also note that when using the Xtralife back-end leaderboards are automatically created, you do not need to create them on the back-end.
 
 ## Submitting a Leaderboard Score
 Below is an example that shows how to submit a score:
