@@ -1,12 +1,6 @@
 IGX supports leaderboards in the same way as IG. Global and connected player leaderboards are supported but not context leaderboards.
 
 ## Setting up Leaderboards
-The following options can be set up for leaderboards:
-```
-FBInstant.options.leaderboardOptions.sortOrder = "hightolow"; // Default
-```
-We can set the sort order of the leaderboard from high to low or low to high.
-
 The leaderboard service is created in the same way as other services, e.g:
 
 ```
@@ -19,7 +13,7 @@ Also note that when using the Xtralife back-end leaderboards are automatically c
 ## Submitting a Leaderboard Score
 Below is an example that shows how to submit a score:
 ```
-FBInstant.getLeaderboardAsync(leaderboard_name)
+FBInstant.getLeaderboardAsync(leaderboard_name, options)
     .then(function(leaderboard) {
         return leaderboard.setScoreAsync(score, meta);
     }).then(function(entry) {
@@ -28,6 +22,8 @@ FBInstant.getLeaderboardAsync(leaderboard_name)
         // Error saving score
     });
 ```
+options will contain various options that are passed to whichever back-end you use, In the case of Xtralife it supports a single option called sortOrder. This can be hightolow or lowtohigh depending on what type of score sorting you you require.
+
 
 ## Retrieving a Leaderboard Score
 Below is an example that shows how to retrieve a score:
