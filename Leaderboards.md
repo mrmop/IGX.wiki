@@ -22,7 +22,7 @@ FBInstant.getLeaderboardAsync(leaderboard_name, options)
         // Error saving score
     });
 ```
-options will contain various options that are passed to whichever back-end you use, In the case of Xtralife it supports a single option called sortOrder. This can be hightolow or lowtohigh depending on what type of score sorting you you require.
+options will contain various options that are passed to whichever back-end you use, In the case of Xtralife it supports a single option called sortOrder. This can be hightolow or lowtohigh depending on what type of score sorting you require.
 
 
 ## Retrieving a Leaderboard Score
