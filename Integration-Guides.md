@@ -61,6 +61,22 @@ new AdsService("gamedistribution");	// Use Game Distribution ads
 ```
 Note that preloading ads is not possible using the Game Distribution SDK so calls to loadAsync() will return successfully. 
 
+## Integrating Poki (Ad Service)
+To integrate Poki, submit your game via the <a href="https://developers.poki.com/">Poki website</a>
+
+Add the following code to set up the ad provider and create it:
+```
+FBInstant.options.adsOptions.startedCallback = PauseAudio;	// Function that will be called to pause audio during ad playback
+FBInstant.options.adsOptions.finishedCallback = ResumeAudio;	// Function that will be called to resume audio post ad playback
+new AdsService("poki");	// Use Poki
+```
+Note that preloading ads is not possible using Poki so calls to loadAsync() will return successfully. 
+
+Add the Poki SDK to your index.html:
+```
+<script src='//game-cdn.poki.com/scripts/v2/poki-sdk.js'></script>
+```
+
 ## Integrating AdInPlay (Ad Service)
 To integrate AdInPlay, <a href="https://www.adinplay.com/">sign up and get approval</a>.
 
