@@ -30,6 +30,7 @@ new AdsService("gamedistribution");
 <li>xtralife - Provides GameService, StorageService, UserService, LeaderboardsService, MessagingService, ReferralService</li>
 <li>kongregate - Provides GameService, UserService, AnalyticsService, PaymentsService, ShareService, ChatService</li>
 <li>crazygames - Provides AdsService</li>
+<li>poki - Provides AdsService</li>
 <li>gamedistribution - Provides AdsService</li>
 <li>adinplay - Provides AdsService</li>
 <li>google - Provides AnalyticsService</li>
