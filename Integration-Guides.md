@@ -31,6 +31,36 @@ Or you can use the utility function:
 ```
 FBInstant.createDefaultServices("kongregate");
 ```
+## Integrating SWAG ( Storage Service, User Service, Leaderboards Service and limited Analytics Service)
+In order to use SWAG you must firstly contact Addicting games as they will need to provide you with access ot their API <a href="https://www.addictinggames.com/game/upload.jsp">hwere</a>
+
+To begin integration of SWAG add the following script to you index file:
+```
+<script src='path provided by SWAG to SWAP API goes here'></script>
+```
+They may also provide a CSS that you will need to add.
+
+Wrap your canvas inside a wrapper div called b5wrapper or whatever name you want to assign to the div.
+
+To set up swag up in code use:
+```
+FBInstant.options.apiKey = 'API key provided by SWAG';
+FBInstant.options.container = document.getElementById('b5wrapper');
+FBInstant.options.devMode = "debug"; // or release
+FBInstant.createDefaultServices("swag");
+```
+Additional info regarding leaderboards, getLeaderboardAsync() accepts a second property called options which supplies the following options:
+<ul>
+<li>period: "weekly",           // Time period, can be alltime, daily, weekly, monthly</li>
+<li>type: "standard",           // Type, standard or weekly. If weekly then scores for each day of week are returned, otherwise single score</li>
+<li>targetDate: null,           // Target start date in format YYYY-MM-DD</li>
+<li>useDaily: "no",             // Use score day instead of score post date</li>
+<li>valueFormat: "default",     // Score value format, can be default, shortDuration, longDuration, seconds, ms</li>
+</ul>
+
+LeaderboardSetScore() accepts a daily property in the extra meta parameter, passing true will cause the daily score to be set for the supplied date.
+LeaderboardGetRank() returns a single leaderboard entry with a daily property that contains a list of daily scores.
+
 ## Integrating Crazy Games (Ad Service)
 To integrate Crazy Games, sign up and create a <a href="https://developer.crazygames.com">developer account</a>
 Add the following script to your index.html:
