@@ -31,6 +31,7 @@ new AdsService("gamedistribution");
 <li>kongregate - Provides GameService, UserService, AnalyticsService, PaymentsService, ShareService, ChatService</li>
 <li>crazygames - Provides AdsService</li>
 <li>poki - Provides AdsService</li>
+<li>swag - Provides StorageService, UserService, LeaderboardsService and limited AnalyticsService</li>
 <li>gamedistribution - Provides AdsService</li>
 <li>adinplay - Provides AdsService</li>
 <li>google - Provides AnalyticsService</li>
