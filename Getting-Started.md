@@ -9,6 +9,7 @@ Before we can begin calling methods of FBInstant we firstly need to decide and s
 ```
 if (FBInstant.ext !== undefined) // Make sure that IGX is available
 {
+    FBInstant.options.name = 'my_game_name';
     FBInstant.options.apiKey = "Xtralife api key";
     FBInstant.options.apiSecret = "xtralife api secret";
     FBInstant.options.devMode = "sandbox";
