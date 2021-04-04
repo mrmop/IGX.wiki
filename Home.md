@@ -53,6 +53,44 @@ The layer also includes additional functionality that is available outside of th
 
 ## Community
 Join the <a href="https://www.facebook.com/IGXSDK/">IGX SDK community on Facebook</a>.
+
+## Examples of games using IGX on the App Stores
+<ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.drmop.dungeonminer">Dungeon Miner on Google Play</a>.</li>
+<li><a href="https://play.google.com/store/apps/details?id=com.drmop.solitairesocial">Soltaire Social (Big) on Google Play</a>.</li>
+<li><a href="https://play.google.com/store/apps/details?id=com.drmop.mergebabies">Merge Babies on Google Play</a>.</li>
+<li><a href="https://itunes.apple.com/us/app/merge-babies/id1444521624">Merge Babies on the App Store</a>.</li>
+<li><a href="https://play.google.com/store/apps/details?id=com.drmop.todayquiz">Today Quizzes on the App Store</a>.</li>
+</ul>
+
+## Examples of games using IGX on the Web
+<ul>
+<li><a href="https://www.crazygames.com/game/merge-babies">Merge Babies on Crazy Games</a>.</li>
+<li><a href="https://gamedistribution.com/games/merge-babies">Merge Babies on Game Distribution</a>.</li>
+<li><a href="https://www.kongregate.com/games/drmop/mergebabies">Merge Babies on Kongregate</a>.</li>
+<li><a href="https://www.crazygames.com/game/blocks-fill-tangram">Blocks Fill Tangram on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/australian-patience">Australian Patience on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/golf-solitaire">Golf Soltaire on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/solitaire-reverse">Soltaire Reverse on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/tri-peaks-solitaire">Tri Peaks Soltaire on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/solitaire-social">Soltaire Social on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/blocks-fill-tangram">Blocks Fill Tangram on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/monster-mash">Monster Mash on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/puzzle-balls">Puzzle Balls on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/daily-kick">Daily Kick on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/candy-cup">Candy Cup on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/friend-falls">Friend Falls on Crazy Games</a>.</li>
+<li><a href="https://www.crazygames.com/game/smash-hits">Friend Falls on Crazy Games</a>.</li>
+<li><a href="https://poki.com/en/g/monster-mash">Monster Mash on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/tri-peaks">Tri Peaks on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/australian-patience">Australian Patience on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/solitaire-golf">Solitaire Golf on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/solitaire-reverse">Solitaire Reverse on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/wordsmith">Wordsmith on Poki</a>.</li>
+<li><a href="https://poki.com/en/g/brain-dozer">Brain Dozer on Poki</a>.</li>
+</ul>
+
+
 ***
 Help keep this project alive by donating
 [![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJFSS5LUSNKMG)
