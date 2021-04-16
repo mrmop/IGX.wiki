@@ -60,7 +60,7 @@ In order to use native sharing you will need to install a Unity plugin called <a
 Social login / leaderboards for iOS Game Centre is available out of the box. If you would like to include Google Play Games for Android then you will need to import and set up <a href="https://github.com/playgameservices/play-games-plugin-for-unity/tree/master/current-build">Google Play Games for Unity</a> and set this up in the Google Play dashboard. GPG is disabled by default and you will need to enable it by defining __IGX_GPG__ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols. GPG is not available for iOS and should be disabled.
 
 ## Analytics
-To enable Firebase analytics define <div>_IGX_FIREBASE_</div> in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols. Unity analytics will be used if no other analytics provider is used.
+To enable Firebase analytics define ___IGX_FIREBASE___ in project Build Settings->Player Settings->Other Settings->Scripting Define Symbols. Unity analytics will be used if no other analytics provider is used.
 
 ## Minimum OS versions:
 <ul>
