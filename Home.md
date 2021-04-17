@@ -56,7 +56,7 @@ Join the <a href="https://www.facebook.com/IGXSDK/">IGX SDK community on Faceboo
 
 ## Examples of games using IGX on the App Stores
 <ul>
-<li><a href="https://play.google.com/store/apps/details?id=com.drmop.dungeonminer">Dungeon Miner on Google Play</a>.</li>
+<li><a href="https://play.google.com/store/apps/details?id=com.drmop.blocksfilltangrampuzzle">Blocks Fill Tangram Puzzle on Google Play</a>.</li>
 <li><a href="https://play.google.com/store/apps/details?id=com.drmop.dungeonminer">Dungeon Miner on Google Play</a>.</li>
 <li><a href="https://play.google.com/store/apps/details?id=com.drmop.solitairesocial">Soltaire Social (Big) on Google Play</a>.</li>
 <li><a href="https://play.google.com/store/apps/details?id=com.drmop.mergebabies">Merge Babies on Google Play</a>.</li>
